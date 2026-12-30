@@ -1,0 +1,49 @@
+owner: m-ahmed-anwer
+repo: fleeticc-status
+
+# The GPS checks go through the API, which connects to each GPS service from inside
+# Railway. Railway's public GPS ports can accept connections while a service is down.
+sites:
+  - name: Website
+    url: https://www.fleeticc.com/
+    icon: https://www.fleeticc.com/icon.png
+  - name: Web App
+    url: https://app.fleeticc.com/login
+    icon: https://www.fleeticc.com/icon.png
+  - name: API
+    url: https://api.fleeticc.com/api/health/live
+    icon: https://www.fleeticc.com/icon.png
+  - name: Main Database
+    url: https://api.fleeticc.com/api/health/ready
+    icon: https://www.fleeticc.com/icon.png
+  - name: GPS Database
+    url: https://api.fleeticc.com/api/health/gps-database
+    icon: https://www.fleeticc.com/icon.png
+  - name: GPS 1R
+    url: https://api.fleeticc.com/api/health/gps/1r
+    icon: https://www.fleeticc.com/icon.png
+  - name: GPS 5R / 8R / OBD
+    slug: gps-5r-8r-obd
+    url: https://api.fleeticc.com/api/health/gps/5r-8r-obd
+    icon: https://www.fleeticc.com/icon.png
+  - name: GPS S5L
+    url: https://api.fleeticc.com/api/health/gps/s5l
+    icon: https://www.fleeticc.com/icon.png
+  - name: GPS GS10G
+    url: https://api.fleeticc.com/api/health/gps/gs10g
+    icon: https://www.fleeticc.com/icon.png
+
+status-website:
+  # Once status.fleeticc.com points to m-ahmed-anwer.github.io, replace baseUrl with:
+  # cname: status.fleeticc.com
+  baseUrl: /fleeticc-status
+  logoUrl: https://www.fleeticc.com/logo.png
+  favicon: https://www.fleeticc.com/icon.png
+  name: Fleeticc Status
+  introTitle: "Fleeticc service status"
+  introMessage: "Live health of the Fleeticc website, web app, API, databases and GPS tracker services."
+  navbar:
+    - title: Status
+      href: /
+    - title: Fleeticc
+      href: https://www.fleeticc.com
