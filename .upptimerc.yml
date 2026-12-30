@@ -34,9 +34,7 @@ sites:
     icon: https://raw.githubusercontent.com/m-ahmed-anwer/fleeticc-status/master/assets/icon.png
 
 status-website:
-  # Once status.fleeticc.com points to m-ahmed-anwer.github.io, replace baseUrl with:
-  # cname: status.fleeticc.com
-  baseUrl: /fleeticc-status
+  cname: status.fleeticc.com
   logoUrl: https://raw.githubusercontent.com/m-ahmed-anwer/fleeticc-status/master/assets/logo.png
   favicon: https://raw.githubusercontent.com/m-ahmed-anwer/fleeticc-status/master/assets/icon.png
   theme: light
