@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.fleeticc.com"><img src="https://www.fleeticc.com/logo.png" alt="Fleeticc" height="64"></a>
+  <a href="https://www.fleeticc.com"><img src="./assets/logo.png" alt="Fleeticc" height="64"></a>
 </p>
 
 # Fleeticc Status
